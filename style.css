@@ -1,0 +1,183 @@
+body{
+background-color: white;
+
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    box-sizing: border-box;
+    width: 100%;
+    background-color:rgb(245, 234, 216);
+    padding: 10px;
+    position:fixed;
+}
+nav ul{
+    display: flex;
+    list-style-type: none;
+    gap: 40px;
+}
+.auteur{
+    display: flex;
+    background-color: rgb(245, 234, 216);;
+}
+.droite1{
+    max-width: 50%;
+    margin-left: 35%;
+    margin: 50px;
+}
+.gauche1{
+    max-width: 50%;
+    margin-left: 10%;
+    margin: 50px;
+    margin-top: 10%;
+}
+.profil{
+   margin-left: 35%;
+}
+h1{
+    margin-top: 40%;
+}
+.logo{
+    display: flex;
+}
+.logo p{
+    margin-top: 60%;
+}
+.texte  {
+    margin-top: 8%;
+}
+}
+#section{
+display: flex;
+margin-top: 20%;
+}
+#section{
+    display: flex;
+}
+.div2{
+    display: flex;
+}
+.divsect2{
+    display: flex;
+    gap: 50px;
+
+}
+.img{
+    border-radius: 10px;
+    margin-left: 50%;
+}
+.img2{
+    margin-left: 10%;
+
+}
+.machine{
+    border-radius: 10px;
+    border: 1px solid rgb(239, 28, 28);
+    width: 300px;
+    height: 300px;
+    padding: 10px;
+}
+.analysis{
+    border-radius: 10px;
+    border: 1px solid rgb(239, 28, 28);
+    width: 300px;
+    height: 300px;
+    padding: 10px;
+}
+.robotic{
+    border-radius: 10px;
+    border: 1px solid rgb(239, 28, 28);
+    width: 300px;
+    height: 300px;
+    padding: 10px;
+}
+.h1{
+    text-align: center;
+}
+.a{
+    text-decoration: none;
+    color: rgb(211, 52, 52);
+    padding-top: 20px;
+}
+.a1{
+    text-decoration: none;
+    color: rgb(211, 52, 52);
+    padding-top: 20px;
+}
+.a2{
+    text-decoration: none;
+    color: rgb(211, 52, 52);
+    padding-top: 20px;
+}
+.a3{
+    text-decoration: none;
+    color: white;
+    padding: 20px;
+    text-transform: uppercase;
+    background-color: red;
+    border-radius: 10px;
+    border: solid;
+    width: 100px;
+    height:20px ;
+    margin-top: 2%;
+}
+.div2{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.a4{
+    text-decoration: none;
+    color: rgb(238, 33, 33);
+    padding: 15px;
+    text-transform: uppercase;
+    border-radius: 10px;
+    border: solid;
+    width: 100px;
+    height:20px ;
+    margin-top: 2%;
+    border-color: red;
+}
+.h1{
+    text-align: center;
+}
+.div3{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+.h1{
+    text-align: center;
+}
+.div4{
+    display: flex;
+    gap: 100px;
+    align-items: center;
+}
+footer{
+    
+    height: auto;
+    color: black;
+}
+.footer1{
+    display: flex;
+    gap: 150px;
+    align-items: center;
+    background-color: rgb(240, 238, 235);
+    width: 100%;
+    color: black;
+}
+.box{
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+hr{
+    background-color: red;
+    height: 3px;
+}
+.subs{
+    padding: 5px;
+    background-color: red;
+    border-radius: 10px;
+    width: 180px;
+}
